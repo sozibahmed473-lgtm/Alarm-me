@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Emerald repeat arc -->
+    <path
+        android:pathData="M29,54A25,25 0,1 1,54 79"
+        android:strokeWidth="3.5"
+        android:strokeColor="#10B981"
+        android:strokeLineCap="round" />
+    <!-- Gold alarm ring -->
+    <path
+        android:pathData="M54,37A17,17 0,1 1,37 54A17,17 0,0 1,54 37Z"
+        android:fillColor="#143D39"
+        android:strokeWidth="3.2"
+        android:strokeColor="#F5B942" />
+    <!-- Clock hands -->
+    <path
+        android:pathData="M54,44L54,54L61,59"
+        android:strokeWidth="3"
+        android:strokeColor="#F5B942"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Coral indicator dot -->
+    <path
+        android:fillColor="#FF6B4A"
+        android:pathData="M71,69m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>
